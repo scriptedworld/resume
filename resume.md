@@ -82,6 +82,6 @@ Web applications and Perl data ingestion at DONOBi; C++ middleware and VB utilit
 
 Together, Bolt, Wrench, and Toolbox turn a suite of quality tools into one pass/fail gate. Bolt normalizes common tool outputs through configurable adapters and aggregates their decisions. Wrench provides schema-validated TOML, JSON, and YAML I/O with bundled schemas. Toolbox supplies the common and language-specific checks, tasks, and adapters Bolt runs.
 
-### Claude tools: Infobot / Qwark / Skid *(Python)*
+### Claude tools: Infobot / Qwark / Skid
 
 Infobot, Qwark, and Skid work at Claude’s native control surfaces: its status line, PreToolUse hooks, and MCP. Infobot exposes project and session state, context use, rate-limit pace, subagent activity, and counterfactual API cost. Qwark gates proposed shell commands against configurable patterns and records each decision with its matching rules and rule-set digest. Skid exposes queued MCP voice generation and identifies which agent needs attention. Claude lets you dictate; Skid lets it talk back.
