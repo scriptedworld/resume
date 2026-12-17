@@ -8,7 +8,7 @@ A smile, or the spark of understanding, is what motivates me: either when someon
 
 ## TECHNICAL SKILLS
 
-**Languages:** Python, Ruby, Java, JavaScript, C++, Rust, Go
+**Languages:** Python, Ruby, Java, JavaScript, C++
 **Infrastructure:** Ansible, Puppet, Docker, k3s/k3d, Kubernetes, RHEL8+/CentOS, Debian, AWS (S3, Kinesis, Redshift)
 **Securing developer pipelines:** GitLab CI, Artifactory, JFrog Xray, SBOM/OCI analysis, CVE remediation, static analysis
 **Observability:** Datadog, operational metrics and dashboards, live queue/state instrumentation
@@ -78,10 +78,10 @@ Web applications and Perl data ingestion at DONOBi; C++ middleware and VB utilit
 
 ## SELECTED ENGINEERING
 
-### Quality tools: Bolt / Wrench / Toolbox *(Rust, Go, Python, and YAML)*
+### Quality tools: Bolt / Wrench / Toolbox *(Python and YAML)*
 
-Together, Bolt, Wrench, and Toolbox turn a suite of quality tools into one pass/fail gate. Bolt normalizes common tool outputs through configurable adapters and aggregates their decisions. Wrench provides schema-validated TOML, JSON, and YAML I/O in separate Rust, Go, and Python implementations, with bundled schemas and parity checks. Toolbox supplies the common and language-specific checks, tasks, and adapters Bolt runs.
+Together, Bolt, Wrench, and Toolbox turn a suite of quality tools into one pass/fail gate. Bolt normalizes common tool outputs through configurable adapters and aggregates their decisions. Wrench provides schema-validated TOML, JSON, and YAML I/O with bundled schemas. Toolbox supplies the common and language-specific checks, tasks, and adapters Bolt runs.
 
-### Claude tools: Infobot / Qwark / Skid *(Go and Python)*
+### Claude tools: Infobot / Qwark / Skid *(Python)*
 
-Infobot, Qwark, and Skid work at Claude’s native control surfaces: its status line, PreToolUse hooks, and MCP. Infobot exposes project and session state, context use, rate-limit pace, subagent activity, and counterfactual API cost; its Go rewrite cut event latency from about 40 ms to about 11 ms. Qwark gates proposed shell commands against configurable patterns and records each decision with its matching rules and rule-set digest. Skid exposes queued MCP voice generation and identifies which agent needs attention. Claude lets you dictate; Skid lets it talk back.
+Infobot, Qwark, and Skid work at Claude’s native control surfaces: its status line, PreToolUse hooks, and MCP. Infobot exposes project and session state, context use, rate-limit pace, subagent activity, and counterfactual API cost. Qwark gates proposed shell commands against configurable patterns and records each decision with its matching rules and rule-set digest. Skid exposes queued MCP voice generation and identifies which agent needs attention. Claude lets you dictate; Skid lets it talk back.
